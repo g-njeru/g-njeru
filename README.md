@@ -35,3 +35,9 @@ _Simulations, scientific data, and visualization of the sky._
 | :--- | :--- | :--- |
 | **[`retro-orbit-visualizer`](https://github.com/g-njeru/retro-orbit-visualizer)** | An orbital mechanics simulator. | `Rust` `Macroquad` `WASM` |
 | **[`tart-frontend`](https://github.com/g-njeru/tart_web_app)** | Interactive telemetry and visualization client for radio telescope observations. | `Web` `Astronomy Data` |
+
+<div align="center">
+
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=g-njeru&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+
+</div>
