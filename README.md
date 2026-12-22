@@ -1,4 +1,4 @@
-- **Background:** End-to-end web applications, APIs, creative coding.
+- **Background:** Full-stack web applications, APIs, creative coding.
 - **Current focus:** Systems programming with **Rust**.
 - **Goal:** Building simulations, scientific data pipelines, and visualizing astronomical data.
 
