@@ -1,10 +1,5 @@
 <div align="center">
 
-<!-- Banner: replace assets/banner.svg with your 1963-style line drawing -->
-<img src="assets/banner.svg" alt="g-njeru" width="720" />
-
-<br/>
-
 _Simulations, scientific data, and visualization of the sky._
 
 </div>
